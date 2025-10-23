@@ -1,0 +1,6 @@
+@Api_HostAddress = https://localhost:5010
+
+GET {{Api_HostAddress}}/api/Claims/
+Accept: application/json
+
+###

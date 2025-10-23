@@ -1,0 +1,37 @@
+﻿@page
+@model Web1.Pages.SecureModel
+@{
+}
+
+<h1>SecurePage</h1>
+This page is only accessible to authenticated users.
+
+<h2>Api Calls</h2>
+<p>
+    Claims Status Code: @Model.ApiStatusCode
+</p>
+<p>
+    @Model.ApiResponse
+</p>
+<p>
+    Customer Status Code: @Model.CustomerApiStatusCode
+</p>
+
+<h2>Claims</h2>
+<dl>
+    @foreach(var c in Model.Claims)
+    {
+        <dt>@c.Type</dt>
+        <dd>@c.Value</dd>
+    }
+</dl>
+
+
+<h2>Properties</h2>
+<dl>
+@foreach(var p in Model.Properties)
+{
+    <dt>@p.Key</dt>
+    <dd>@p.Value</dd>
+}
+</dl>
